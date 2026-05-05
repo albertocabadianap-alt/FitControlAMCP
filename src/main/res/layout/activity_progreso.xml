@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="#111827">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:padding="25dp"
+        android:gravity="center">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Progreso Deportivo"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:layout_marginBottom="20dp" />
+
+        <Spinner
+            android:id="@+id/spinnerFiltro"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="20dp" />
+
+        <TextView
+            android:id="@+id/txtTotalEjercicios"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Total ejercicios: 0"
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"
+            android:layout_marginBottom="12dp" />
+
+        <TextView
+            android:id="@+id/txtTotalSeries"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Total series: 0"
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"
+            android:layout_marginBottom="12dp" />
+
+        <TextView
+            android:id="@+id/txtTotalRepeticiones"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Total repeticiones: 0"
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"
+            android:layout_marginBottom="12dp" />
+
+        <TextView
+            android:id="@+id/txtPesoTotal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Peso total registrado: 0 kg"
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"
+            android:layout_marginBottom="12dp" />
+
+        <TextView
+            android:id="@+id/txtPesoMaximo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Peso maximo registrado: 0 kg"
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"
+            android:layout_marginBottom="20dp" />
+
+        <TextView
+            android:id="@+id/txtResumen"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Resumen del progreso"
+            android:textColor="#D1D5DB"
+            android:textSize="16sp"
+            android:layout_marginBottom="25dp" />
+
+        <com.github.mikephil.charting.charts.BarChart
+            android:id="@+id/barChart"
+            android:layout_width="match_parent"
+            android:layout_height="260dp"
+            android:layout_marginBottom="20dp" />
+
+        <Button
+            android:id="@+id/btnVolverProgreso"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Volver"
+            android:backgroundTint="#374151"
+            android:textColor="#FFFFFF" />
+
+    </LinearLayout>
+</ScrollView>

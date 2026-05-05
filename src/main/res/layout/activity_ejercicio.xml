@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="#111827">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:padding="25dp"
+        android:gravity="center">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Añadir Ejercicio"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:layout_marginBottom="20dp" />
+
+        <Spinner
+            android:id="@+id/spinnerRutinas"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="18dp" />
+
+        <EditText
+            android:id="@+id/edtNombreEjercicio"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Nombre del ejercicio"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#9CA3AF"
+            android:backgroundTint="#3B82F6"
+            android:layout_marginBottom="12dp" />
+
+        <EditText
+            android:id="@+id/edtSeries"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Series"
+            android:inputType="number"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#9CA3AF"
+            android:backgroundTint="#3B82F6"
+            android:layout_marginBottom="12dp" />
+
+        <EditText
+            android:id="@+id/edtRepeticiones"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Repeticiones"
+            android:inputType="number"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#9CA3AF"
+            android:backgroundTint="#3B82F6"
+            android:layout_marginBottom="12dp" />
+
+        <EditText
+            android:id="@+id/edtPeso"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Peso kg"
+            android:inputType="numberDecimal"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#9CA3AF"
+            android:backgroundTint="#3B82F6"
+            android:layout_marginBottom="20dp" />
+
+        <Button
+            android:id="@+id/btnGuardarEjercicio"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Guardar Ejercicio"
+            android:backgroundTint="#2563EB"
+            android:textColor="#FFFFFF"
+            android:layout_marginBottom="12dp"/>
+
+        <Button
+            android:id="@+id/btnVolverEjercicio"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Volver"
+            android:backgroundTint="#374151"
+            android:textColor="#FFFFFF"/>
+
+    </LinearLayout>
+</ScrollView>

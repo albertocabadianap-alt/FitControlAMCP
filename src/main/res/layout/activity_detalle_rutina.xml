@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#111827"
+    android:padding="22dp"
+    android:gravity="center">
+
+    <TextView
+        android:id="@+id/txtTituloRutina"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Detalle de Rutina"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:layout_marginBottom="10dp" />
+
+    <TextView
+        android:id="@+id/txtDescripcionRutina"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Descripcion"
+        android:textSize="16sp"
+        android:textColor="#D1D5DB"
+        android:layout_marginBottom="20dp" />
+
+    <ListView
+        android:id="@+id/listViewEjerciciosRutina"
+        android:layout_width="match_parent"
+        android:layout_height="420dp"
+        android:divider="#374151"
+        android:dividerHeight="1dp" />
+
+    <Button
+        android:id="@+id/btnVolverDetalleRutina"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Volver"
+        android:backgroundTint="#374151"
+        android:textColor="#FFFFFF"
+        android:layout_marginTop="12dp" />
+
+</LinearLayout>
